@@ -14,7 +14,7 @@ def test_ssrf():
     print("iniciando teste de SSRF no endpoint /api/toghibli...\n")
     
     for endpoint in INTERNAL_ENDPOINTS:
-        print(f"[*] Testando: {endpoint}")
+        print(f"Testando: {endpoint}")
         try:
            
             response = requests.get(TARGET + endpoint, timeout=5)
