@@ -12,4 +12,4 @@ Impacto
 Conclusão: as falhas demonstram que a infraestrutura expõe dados sensíveis de cidadãos e possui brechas críticas de isolamento de rede e controle de acesso. As três falhas foram corrigidas pelo time da plataforma.
 
 PoC created on 04/10/2026
-PATCHED 05/11/2026
+PATCHED 04/10/2026
